@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.14",
-    "@sequencemedia/eslint-config-typescript": "0.2.30",
+    "@sequencemedia/eslint-config-typescript": "0.2.31",
     "@types/node": "^26.6.12",
     "@types/yargs-parser": "^21.0.3",
     "eslint": "10.17.0",
